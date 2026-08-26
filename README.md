@@ -174,6 +174,17 @@ lsme/
 
 ---
 
+## 🔗 See Also
+
+| Tool | What it does |
+|---|---|
+| [`lsnotme`](https://github.com/007Style/lsnotme) | List files **not** owned by the current user |
+| [`lswho`](https://github.com/007Style/lswho) | Show the unique set of **all owners** in a directory |
+| [`lsyou`](https://github.com/007Style/lsyou) | List files owned by **a named user** |
+| [`lsdup`](https://github.com/007Style/lsdup) | Find duplicate files, reclaim your disk |
+
+---
+
 ## 📄 License
 
 MIT © 2025 Daneyand. See [LICENSE](LICENSE).
